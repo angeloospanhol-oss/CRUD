@@ -78,7 +78,7 @@ async function cadastrarItem(evento) {
 // ========================================================
 async function devolverItem(id) {
     const nomePessoa = prompt("Digite o nome de quem está retirando o item:");
-    if (!nomepessoa) return;
+    if (!nomePessoa) return;
 
     const resposta = await fetch('${API_URL}/${id}/devolver', {
         method: "PUT",

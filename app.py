@@ -10,7 +10,7 @@ def listar_itens():
     conn = conectar()
     cursor = conn.cursor(dictionary=True)
 
-    cursor.execute("SELECT * FROM itens ORDER BEY id DESC")
+    cursor.execute("SELECT * FROM itens ORDER BY id DESC")
     lista = cursor.fetchall()
 
     cursor.close()
